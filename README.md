@@ -1,56 +1,57 @@
 <div align="center">
 
-# HoloCalc 3D
+# SuperCalculator
 
 ### The next-generation AI scientific calculator that fits in your pocket
 
 **Type a number. Watch maths come alive in 3D.**
 
-<img src="docs/screenshots/home.png" alt="HoloCalc 3D home screen" width="300">
+<img src="docs/screenshots/home.png" alt="SuperCalculator home screen" width="300">
 
 <br><br>
 
-<a href="https://holocalc-3d.streamlit.app/"><img src="https://img.shields.io/badge/%E2%96%B6%20Try%20it%20now-holocalc--3d.streamlit.app-22d3ee?style=for-the-badge&labelColor=0b1220" alt="Try HoloCalc 3D now"></a>
-
 </div>
 
-## Put it on your phone in 30 seconds
+## Create and run the Streamlit app
 
-HoloCalc 3D is made to live on your phone's home screen like an app. There's nothing to download from an app store.
+### Run locally
 
-<table>
-  <tr>
-    <td align="center" width="200">
-      <img src="docs/screenshots/qr-holocalc-3d.png" alt="QR code for holocalc-3d.streamlit.app" width="170"><br>
-      <sub>Scan with your phone camera</sub>
-</td>
-    <td>
+**Requirements:** Python 3.12 (recommended), Git, and a browser.
 
-**1. Open it.** Scan the QR code, or go to **[holocalc-3d.streamlit.app](https://holocalc-3d.streamlit.app/)** on your phone.
+```bash
+git clone https://github.com/Rayyan-Hashim/SuperCalc.git
+cd SuperCalc
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+python -m streamlit run app.py
+```
 
-**2. Add it to your home screen.**
+On Windows PowerShell, activate the virtual environment with `.venv\Scripts\Activate.ps1`. Streamlit opens the app at <http://localhost:8501>.
 
-- **iPhone / iPad (Safari):** tap the **Share** button <kbd>⬆</kbd> → **Add to Home Screen** → **Add**.
-- **Android (Chrome):** tap the menu <kbd>⋮</kbd> → **Add to Home screen** (or **Install app**) → **Add**.
-- **Samsung Internet:** tap <kbd>☰</kbd> → **Add page to** → **Home screen**.
+### Deploy to Streamlit Community Cloud
 
-**3. Launch it.** Tap the new **HoloCalc 3D** icon on your home screen, just like any other app.
+1. Push this repository to GitHub.
+2. Open [share.streamlit.io](https://share.streamlit.io/) and sign in.
+3. Choose **Create app**.
+4. Select the GitHub repository, branch (usually `main`), and set **Main file path** to `app.py`.
+5. Use Python 3.12 if the app configuration offers a Python version.
+6. Deploy. Streamlit Cloud installs [requirements.txt](requirements.txt) automatically.
 
-</td>
-  </tr>
-</table>
+No API keys or environment variables are required. After deployment, your app will have a Streamlit URL that you can open on a phone or add to the home screen.
 
 > **Tips for the best experience**
 > - Hold your phone **upright (portrait)**; the calculator is designed for it.
 > - You need an **internet connection**, because the maths runs in the cloud.
 > - If the app has been idle for a while it may take a few seconds to wake up. If you see a "wake up" button, tap it and wait.
-> - Light or dark phone mode both work; HoloCalc 3D always uses its own black theme.
+> - Light or dark phone mode both work; SuperCalculator always uses its own black theme.
 
 ---
 
 ## Your calculator just levelled up
 
-Most school calculators show you a number, and that's it. **HoloCalc 3D** shows you *why*.
+Most school calculators show you a number, and that's it. **SuperCalculator** shows you *why*.
 
 It looks and feels like the classic calculator you already know, with chunky keys and a big `=` button. Its screen is a glowing holographic display, though, and it can draw **colourful 3D worlds** right where the digits used to be. Spin them with your finger, zoom in, change a number and watch the whole shape transform.
 
@@ -101,23 +102,21 @@ It was designed and built with the help of **AI coding agents**, and it's made f
 1. **Warm up:** type `sin(30)` and press `=`. You should get **0.5**.
 2. **Throw a ball:** tap **Physics**, then **Proj**. Type `30`, press `=`, then type `45` and press `=`. How far does it fly? Now try `60`°. Does it go further or higher?
 3. **Shape shifter:** tap **3D**, then **Ripple**. Type `2` and press `=`. Watch the waves grow. Spin it with your finger.
-4. **Challenge a friend:** which launch angle gives the longest range? Use HoloCalc 3D to prove it.
+4. **Challenge a friend:** which launch angle gives the longest range? Use SuperCalculator to prove it.
 
 ## Make it your own
 
-HoloCalc 3D is open for students to **remix with AI**. Want a new 3D shape, a colour theme or your favourite physics formula? Ask an AI coding agent to build it for you:
+SuperCalculator is open for students to **remix with AI**. Want a new 3D shape, a colour theme or your favourite physics formula? Ask an AI coding agent to build it for you:
 
 - **[EXTENDING.md](EXTENDING.md):** copy-and-paste prompts for your coding agent, made for students.
 - **[SKILLS.md](SKILLS.md):** the full technical guide for AI coding agents and developers, including how to run and deploy your own copy.
-- **[HoloCalc 3D — STEM tutoring laboratory](docs/HoloCalc_3D_STEM_Tutoring_Lab.ipynb):** a self-contained Jupyter notebook that teaches the maths and physics behind the calculator. Run it in Google Colab, no installation needed.
-
-**Live app:** [holocalc-3d.streamlit.app](https://holocalc-3d.streamlit.app/)
+- **[SuperCalculator — STEM tutoring laboratory](docs/SuperCalculator_STEM_Tutoring_Lab.ipynb):** a self-contained Jupyter notebook that teaches the maths and physics behind the calculator. Run it in Google Colab, no installation needed.
 
 ---
 
 <div align="center">
 
-**HoloCalc 3D** · Math · Physics · 3D · Built with Python and Streamlit for high-school STEM
+**SuperCalculator** · Math · Physics · 3D · Built with Python and Streamlit for high-school STEM
 
 <sub>A learning tool that uses simplified school models. Always check your units and assumptions.</sub>
 

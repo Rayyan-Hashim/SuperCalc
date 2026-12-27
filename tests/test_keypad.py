@@ -59,6 +59,7 @@ class TestCalculatorPage(unittest.TestCase):
         self.assertEqual(len(at.title), 0)
         self.assertEqual(len(at.expander), 0)
         self.assertEqual(at.session_state["calc_program"], None)
+        self.assertTrue(any("SuperCalculator" in md.value for md in at.markdown))
 
     def test_function_keys_take_input_from_the_keypad(self):
         at = self.press(self.app(), "prog-phys-proj")

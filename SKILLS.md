@@ -1,10 +1,10 @@
 # SKILLS.md: guide for AI coding agents
 
-Read this before changing HoloCalc 3D. It covers the architecture, the rules you must not break, step-by-step recipes and the checks to run before you finish. For student-friendly ready-to-paste prompts, see [EXTENDING.md](EXTENDING.md).
+Read this before changing SuperCalculator. It covers the architecture, the rules you must not break, step-by-step recipes and the checks to run before you finish. For student-friendly ready-to-paste prompts, see [EXTENDING.md](EXTENDING.md).
 
 ## 1. What the app is
 
-HoloCalc 3D is a single-page Streamlit app that looks and behaves like a handheld scientific calculator on a phone.
+SuperCalculator is a single-page Streamlit app that looks and behaves like a handheld scientific calculator on a phone.
 
 - **Top:** a dark "holographic" display showing the expression, results, 2D graphs and interactive 3D Plotly plots.
 - **Bottom:** a classic keypad, then a neon function deck with three groups: Math, Physics and 3D.
@@ -124,7 +124,7 @@ Take screenshots at about 390×844 with Playwright (`pip install playwright && p
 
 ## 8. Deployment
 
-Live app: <https://holocalc-3d.streamlit.app/>. Students install it from the browser with Add to Home Screen, as described in the README. There is no custom web app manifest or service worker, so it needs an internet connection.
+There is no custom web app manifest or service worker. Deploy the app as Streamlit Community Cloud or run it from a server; an internet connection is needed only for remote access.
 
 Push to `main`. Streamlit Community Cloud runs `app.py` with Python 3.12 and installs [requirements.txt](requirements.txt). There are no secrets, database or external APIs.
 
